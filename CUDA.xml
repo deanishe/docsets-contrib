@@ -1,0 +1,15 @@
+<entry>
+            <name>CUDA</name>
+            <version>12.1</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/CUDA/CUDA.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/CUDA/CUDA.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/CUDA/CUDA.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/CUDA/CUDA.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/CUDA/CUDA.tgz</url>
+		  <other-versions>
+                  <version><name>12.1</name></version>
+        <version><name>10.0.130</name></version>
+        <version><name>9.2.148</name></version>
+        <version><name>8.0</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,14 @@
+<entry>
+            <name>MLflow</name>
+            <version>1.14.1</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/MLflow/MLflow.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/MLflow/MLflow.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/MLflow/MLflow.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/MLflow/MLflow.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/MLflow/MLflow.tgz</url>
+		  <other-versions>
+                  <version><name>1.14.1</name></version>
+        <version><name>1.13.1</name></version>
+        <version><name>1.12.1</name></version>
+            </other-versions>
+          </entry>

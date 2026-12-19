@@ -1,0 +1,14 @@
+<entry>
+            <name>Apache_Commons_Collections</name>
+            <version>4.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Apache_Commons_Collections/Apache_Commons_Collections.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Apache_Commons_Collections/Apache_Commons_Collections.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Apache_Commons_Collections/Apache_Commons_Collections.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Apache_Commons_Collections/Apache_Commons_Collections.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Apache_Commons_Collections/Apache_Commons_Collections.tgz</url>
+		  <other-versions>
+                  <version><name>undefined</name></version>
+        <version><name>4.0</name></version>
+        <version><name>3.2.1</name></version>
+            </other-versions>
+          </entry>

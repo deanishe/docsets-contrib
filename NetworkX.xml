@@ -1,0 +1,14 @@
+<entry>
+            <name>NetworkX</name>
+            <version>3.1</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/NetworkX/NetworkX.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/NetworkX/NetworkX.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/NetworkX/NetworkX.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/NetworkX/NetworkX.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/NetworkX/NetworkX.tgz</url>
+		  <other-versions>
+                  <version><name>3.1</name></version>
+        <version><name>2.1</name></version>
+        <version><name>1.11</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,19 @@
+<entry>
+            <name>bazel</name>
+            <version>9.1.0/latest_0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/bazel/bazel.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/bazel/bazel.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/bazel/bazel.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/bazel/bazel.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/bazel/bazel.tgz</url>
+		  <other-versions>
+                  <version><name>9.1.0/0</name></version>
+        <version><name>9.0.0/0</name></version>
+        <version><name>8.0.0/0</name></version>
+        <version><name>7.6.0/0</name></version>
+        <version><name>7.5.0/0</name></version>
+        <version><name>7.4.0/0</name></version>
+        <version><name>7.0.0/0</name></version>
+        <version><name>6.5.0/0</name></version>
+            </other-versions>
+          </entry>

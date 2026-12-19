@@ -1,0 +1,22 @@
+<entry>
+            <name>Pillow</name>
+            <version>10.4.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Pillow/Pillow.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Pillow/Pillow.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Pillow/Pillow.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Pillow/Pillow.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Pillow/Pillow.tgz</url>
+		  <other-versions>
+                  <version><name>10.4.0</name></version>
+        <version><name>10.0.1</name></version>
+        <version><name>9.4.0</name></version>
+        <version><name>9.1.1</name></version>
+        <version><name>8.2.0</name></version>
+        <version><name>8.1.0</name></version>
+        <version><name>7.0.0</name></version>
+        <version><name>6.2.0</name></version>
+        <version><name>5.1.1</name></version>
+        <version><name>3.3.0</name></version>
+        <version><name>2.8.2</name></version>
+            </other-versions>
+          </entry>

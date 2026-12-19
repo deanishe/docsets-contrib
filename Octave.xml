@@ -1,0 +1,18 @@
+<entry>
+            <name>Octave</name>
+            <version>6.4.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Octave/Octave.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Octave/Octave.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Octave/Octave.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Octave/Octave.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Octave/Octave.tgz</url>
+		  <other-versions>
+                  <version><name>6.4.0</name></version>
+        <version><name>6.3.0</name></version>
+        <version><name>6.2.0</name></version>
+        <version><name>6.1.0</name></version>
+        <version><name>5.2.0</name></version>
+        <version><name>4.4.1</name></version>
+        <version><name>3.8.0</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,13 @@
+<entry>
+            <name>ICU</name>
+            <version>59.1/20170607</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/ICU/ICU.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/ICU/ICU.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/ICU/ICU.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/ICU/ICU.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/ICU/ICU.tgz</url>
+		  <other-versions>
+                  <version><name>undefined</name></version>
+        <version><name>59.1</name></version>
+            </other-versions>
+          </entry>

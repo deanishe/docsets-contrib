@@ -1,0 +1,12 @@
+<entry>
+            <name>ns-3</name>
+            <version>3.35</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/ns-3/ns-3.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/ns-3/ns-3.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/ns-3/ns-3.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/ns-3/ns-3.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/ns-3/ns-3.tgz</url>
+		  <other-versions>
+                  <version><name>3.34</name></version>
+            </other-versions>
+          </entry>

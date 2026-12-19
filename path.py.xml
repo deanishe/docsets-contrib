@@ -1,0 +1,17 @@
+<entry>
+            <name>path.py</name>
+            <version>11.0.1</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/path.py/path.py.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/path.py/path.py.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/path.py/path.py.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/path.py/path.py.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/path.py/path.py.tgz</url>
+		  <other-versions>
+                  <version><name>10.6</name></version>
+        <version><name>9.1</name></version>
+        <version><name>8.3.0</name></version>
+        <version><name>7.7.1</name></version>
+        <version><name>6.2</name></version>
+        <version><name>5.3</name></version>
+            </other-versions>
+          </entry>

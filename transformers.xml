@@ -1,0 +1,14 @@
+<entry>
+            <name>transformers</name>
+            <version>5.2.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/transformers/transformers.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/transformers/transformers.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/transformers/transformers.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/transformers/transformers.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/transformers/transformers.tgz</url>
+		  <other-versions>
+                  <version><name>4.5.0</name></version>
+        <version><name>4.2.1</name></version>
+        <version><name>2.9.1</name></version>
+            </other-versions>
+          </entry>

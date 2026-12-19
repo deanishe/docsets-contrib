@@ -1,0 +1,15 @@
+<entry>
+            <name>Hapi</name>
+            <version>16.6</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Hapi/hapi.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Hapi/hapi.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Hapi/hapi.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Hapi/hapi.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Hapi/hapi.tgz</url>
+		  <other-versions>
+                  <version><name>16.6</name></version>
+        <version><name>15.2</name></version>
+        <version><name>14.2</name></version>
+        <version><name>13.4</name></version>
+            </other-versions>
+          </entry>

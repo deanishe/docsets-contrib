@@ -1,0 +1,12 @@
+<entry>
+            <name>Alfred</name>
+            <version>4.1.x/3_2020-07-23</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Alfred/alfred.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Alfred/alfred.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Alfred/alfred.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Alfred/alfred.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Alfred/alfred.tgz</url>
+		  <other-versions>
+                  <version><name>4.1.x/3_2020-07-23</name></version>
+            </other-versions>
+          </entry>

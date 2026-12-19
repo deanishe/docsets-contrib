@@ -1,0 +1,13 @@
+<entry>
+            <name>pyro</name>
+            <version>1.8.6</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/pyro/pyro.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/pyro/pyro.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/pyro/pyro.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/pyro/pyro.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/pyro/pyro.tgz</url>
+		  <other-versions>
+                  <version><name>1.8.6</name></version>
+        <version><name>0.3.1</name></version>
+            </other-versions>
+          </entry>

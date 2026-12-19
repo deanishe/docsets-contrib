@@ -1,0 +1,15 @@
+<entry>
+            <name>RxSwift</name>
+            <version>6.6.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/RxSwift/RxSwift.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/RxSwift/RxSwift.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/RxSwift/RxSwift.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/RxSwift/RxSwift.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/RxSwift/RxSwift.tgz</url>
+		  <other-versions>
+                  <version><name>6.7.1</name></version>
+        <version><name>6.6.0</name></version>
+        <version><name>6.5.0</name></version>
+        <version><name>4.4.0</name></version>
+            </other-versions>
+          </entry>

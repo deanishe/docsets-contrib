@@ -1,0 +1,19 @@
+<entry>
+            <name>Three.js</name>
+            <version>r179</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Three.js/threejs.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Three.js/threejs.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Three.js/threejs.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Three.js/threejs.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Three.js/threejs.tgz</url>
+		  <other-versions>
+                  <version><name>r179</name></version>
+        <version><name>r146</name></version>
+        <version><name>r77</name></version>
+        <version><name>r76</name></version>
+        <version><name>r72</name></version>
+        <version><name>r71</name></version>
+        <version><name>r70</name></version>
+        <version><name>r69</name></version>
+            </other-versions>
+          </entry>

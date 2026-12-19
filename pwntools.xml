@@ -1,0 +1,13 @@
+<entry>
+            <name>pwntools</name>
+            <version>4.13.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/pwntools/pwntools.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/pwntools/pwntools.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/pwntools/pwntools.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/pwntools/pwntools.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/pwntools/pwntools.tgz</url>
+		  <other-versions>
+                  <version><name>4.13.0</name></version>
+        <version><name>3.14.0dev</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,17 @@
+<entry>
+            <name>Jest</name>
+            <version>24.1.1</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Jest/Jest.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Jest/Jest.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Jest/Jest.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Jest/Jest.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Jest/Jest.tgz</url>
+		  <other-versions>
+                  <version><name>24.1.1</name></version>
+        <version><name>23.1.0</name></version>
+        <version><name>20.0.4</name></version>
+        <version><name>19.0.2</name></version>
+        <version><name>12.0.2</name></version>
+        <version><name>0.8.0</name></version>
+            </other-versions>
+          </entry>

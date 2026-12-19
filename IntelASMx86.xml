@@ -1,0 +1,16 @@
+<entry>
+            <name>IntelASMx86</name>
+            <version>2022-09-15</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/IntelASMx86/IntelASMx86.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/IntelASMx86/IntelASMx86.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/IntelASMx86/IntelASMx86.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/IntelASMx86/IntelASMx86.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/IntelASMx86/IntelASMx86.tgz</url>
+		  <other-versions>
+                  <version><name>2022-09-15</name></version>
+        <version><name>2019-05-30</name></version>
+        <version><name>2019-02-12</name></version>
+        <version><name>2018-12-22</name></version>
+        <version><name>2018-05-20</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,13 @@
+<entry>
+            <name>OpenXR</name>
+            <version>1.1.57</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/OpenXR/OpenXR.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/OpenXR/OpenXR.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/OpenXR/OpenXR.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/OpenXR/OpenXR.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/OpenXR/OpenXR.tgz</url>
+		  <other-versions>
+                  <version><name>1.1.57</name></version>
+        <version><name>1.0.34</name></version>
+            </other-versions>
+          </entry>

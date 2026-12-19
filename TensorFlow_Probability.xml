@@ -1,0 +1,13 @@
+<entry>
+            <name>TensorFlow_Probability</name>
+            <version>0.14.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_Probability/TensorFlow_Probability.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_Probability/TensorFlow_Probability.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_Probability/TensorFlow_Probability.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_Probability/TensorFlow_Probability.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_Probability/TensorFlow_Probability.tgz</url>
+		  <other-versions>
+                  <version><name>0.14.0</name></version>
+        <version><name>0.11.1</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,12 @@
+<entry>
+            <name>Parse_iOS_SDK</name>
+            <version>1.10.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Parse_iOS_SDK/Parse-iOS-SDK.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Parse_iOS_SDK/Parse-iOS-SDK.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Parse_iOS_SDK/Parse-iOS-SDK.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Parse_iOS_SDK/Parse-iOS-SDK.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Parse_iOS_SDK/Parse-iOS-SDK.tgz</url>
+		  <other-versions>
+                  <version><name>1.10.0</name></version>
+            </other-versions>
+          </entry>

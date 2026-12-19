@@ -1,0 +1,12 @@
+<entry>
+            <name>TensorFlow_2</name>
+            <version>.4.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_2/TensorFlow_2.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_2/TensorFlow_2.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_2/TensorFlow_2.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_2/TensorFlow_2.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow_2/TensorFlow_2.tgz</url>
+		  <other-versions>
+                  <version><name>2.4.0</name></version>
+            </other-versions>
+          </entry>

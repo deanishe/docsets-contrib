@@ -1,0 +1,12 @@
+<entry>
+            <name>Zimbra_SOAP_API</name>
+            <version>8.7.11</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Zimbra_SOAP_API/zimbra-soap-api.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Zimbra_SOAP_API/zimbra-soap-api.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Zimbra_SOAP_API/zimbra-soap-api.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Zimbra_SOAP_API/zimbra-soap-api.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Zimbra_SOAP_API/zimbra-soap-api.tgz</url>
+		  <other-versions>
+                  <version><name>8.7.11</name></version>
+            </other-versions>
+          </entry>

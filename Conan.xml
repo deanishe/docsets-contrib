@@ -1,0 +1,12 @@
+<entry>
+            <name>Conan</name>
+            <version>2.26</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Conan/Conan.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Conan/Conan.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Conan/Conan.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Conan/Conan.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Conan/Conan.tgz</url>
+		  <other-versions>
+                  <version><name>2.24</name></version>
+            </other-versions>
+          </entry>

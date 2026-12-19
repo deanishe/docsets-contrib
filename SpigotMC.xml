@@ -1,0 +1,16 @@
+<entry>
+            <name>SpigotMC</name>
+            <version>1.19</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/SpigotMC/SpigotMC.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/SpigotMC/SpigotMC.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/SpigotMC/SpigotMC.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/SpigotMC/SpigotMC.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/SpigotMC/SpigotMC.tgz</url>
+		  <other-versions>
+                  <version><name>1.19</name></version>
+        <version><name>1.18.2</name></version>
+        <version><name>1.16.5</name></version>
+        <version><name>1.15.2</name></version>
+        <version><name>1.8.8</name></version>
+            </other-versions>
+          </entry>

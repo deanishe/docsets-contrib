@@ -1,0 +1,13 @@
+<entry>
+            <name>pymc</name>
+            <version>5.14.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/pymc/PyMC.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/pymc/PyMC.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/pymc/PyMC.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/pymc/PyMC.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/pymc/PyMC.tgz</url>
+		  <other-versions>
+                  <version><name>5.14.0</name></version>
+        <version><name>5.9.0</name></version>
+            </other-versions>
+          </entry>

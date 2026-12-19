@@ -1,0 +1,12 @@
+<entry>
+            <name>Deno</name>
+            <version>v1.39.0+ba00b20</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Deno/Deno.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Deno/Deno.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Deno/Deno.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Deno/Deno.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Deno/Deno.tgz</url>
+		  <other-versions>
+                  <version><name>v1.26.2</name></version>
+            </other-versions>
+          </entry>

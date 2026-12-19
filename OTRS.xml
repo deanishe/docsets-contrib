@@ -1,0 +1,24 @@
+<entry>
+            <name>OTRS</name>
+            <version>6.0.32</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/OTRS/znuny6.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/OTRS/znuny6.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/OTRS/znuny6.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/OTRS/znuny6.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/OTRS/znuny6.tgz</url>
+		  <other-versions>
+                  <version><name>undefined</name></version>
+        <version><name>5.0.42</name></version>
+        <version><name>4.0.33</name></version>
+        <version><name>3.3.20</name></version>
+        <version><name>2.4</name></version>
+        <version><name>FAQ</name></version>
+        <version><name>GeneralCatalog</name></version>
+        <version><name>ITSM</name></version>
+        <version><name>ITSMCore</name></version>
+        <version><name>ImportExport</name></version>
+        <version><name>ITSMChangeManagement</name></version>
+        <version><name>ITSMServiceLevelManagement</name></version>
+        <version><name>ITSMConfigurationManagement</name></version>
+            </other-versions>
+          </entry>

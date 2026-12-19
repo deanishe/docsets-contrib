@@ -1,0 +1,12 @@
+<entry>
+            <name>PyMongo</name>
+            <version>3.12.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/PyMongo/PyMongo.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/PyMongo/PyMongo.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/PyMongo/PyMongo.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/PyMongo/PyMongo.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/PyMongo/PyMongo.tgz</url>
+		  <other-versions>
+                  <version><name>3.12.0</name></version>
+            </other-versions>
+          </entry>

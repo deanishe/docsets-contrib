@@ -1,0 +1,20 @@
+<entry>
+            <name>Matrix</name>
+            <version>1.12</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Matrix/Matrix.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Matrix/Matrix.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Matrix/Matrix.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Matrix/Matrix.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Matrix/Matrix.tgz</url>
+		  <other-versions>
+                  <version><name>1.12</name></version>
+        <version><name>1.11</name></version>
+        <version><name>1.10</name></version>
+        <version><name>1.9</name></version>
+        <version><name>1.8</name></version>
+        <version><name>1.7</name></version>
+        <version><name>1.6</name></version>
+        <version><name>1.5</name></version>
+        <version><name>1.4</name></version>
+            </other-versions>
+          </entry>

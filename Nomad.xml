@@ -1,0 +1,15 @@
+<entry>
+            <name>Nomad</name>
+            <version>1.1.2/001-6cba3c5c</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Nomad/Nomad.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Nomad/Nomad.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Nomad/Nomad.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Nomad/Nomad.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Nomad/Nomad.tgz</url>
+		  <other-versions>
+                  <version><name>1.1.2/001-6cba3c5c</name></version>
+        <version><name>1.0.8/001-e129d3a5</name></version>
+        <version><name>0.12.12/001-46e70fef</name></version>
+        <version><name>0.11.7/001-c07678c3</name></version>
+            </other-versions>
+          </entry>

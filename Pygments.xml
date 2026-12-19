@@ -1,0 +1,12 @@
+<entry>
+            <name>Pygments</name>
+            <version>2.4.2</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Pygments/Pygments.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Pygments/Pygments.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Pygments/Pygments.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Pygments/Pygments.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Pygments/Pygments.tgz</url>
+		  <other-versions>
+                  <version><name>2.4.2</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,12 @@
+<entry>
+            <name>Elm</name>
+            <version>0.19.1/packages-2026-02-14</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Elm/Elm.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Elm/Elm.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Elm/Elm.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Elm/Elm.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Elm/Elm.tgz</url>
+		  <other-versions>
+                  <version><name>0.18.0/packages-2018-07-18</name></version>
+            </other-versions>
+          </entry>

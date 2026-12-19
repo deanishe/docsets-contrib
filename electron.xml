@@ -1,0 +1,14 @@
+<entry>
+            <name>electron</name>
+            <version>2.0.2</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/electron/electron.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/electron/electron.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/electron/electron.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/electron/electron.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/electron/electron.tgz</url>
+		  <other-versions>
+                  <version><name>2.0.2</name></version>
+        <version><name>1.8.4</name></version>
+        <version><name>0.37.7</name></version>
+            </other-versions>
+          </entry>

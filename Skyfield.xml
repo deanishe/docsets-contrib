@@ -1,0 +1,18 @@
+<entry>
+            <name>Skyfield</name>
+            <version>1.53</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Skyfield/Skyfield.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Skyfield/Skyfield.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Skyfield/Skyfield.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Skyfield/Skyfield.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Skyfield/Skyfield.tgz</url>
+		  <other-versions>
+                  <version><name>1.53</name></version>
+        <version><name>1.52</name></version>
+        <version><name>1.51</name></version>
+        <version><name>1.49</name></version>
+        <version><name>1.48</name></version>
+        <version><name>1.47</name></version>
+        <version><name>1.46</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,12 @@
+<entry>
+            <name>fp-ts</name>
+            <version>2.9.5</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/fp-ts/fp-ts.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/fp-ts/fp-ts.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/fp-ts/fp-ts.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/fp-ts/fp-ts.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/fp-ts/fp-ts.tgz</url>
+		  <other-versions>
+                  <version><name>2.9.5</name></version>
+            </other-versions>
+          </entry>

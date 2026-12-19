@@ -1,0 +1,14 @@
+<entry>
+            <name>Carbon</name>
+            <version>2.62.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Carbon/Carbon.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Carbon/Carbon.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Carbon/Carbon.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Carbon/Carbon.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Carbon/Carbon.tgz</url>
+		  <other-versions>
+                  <version><name>2.62.0</name></version>
+        <version><name>2.61.0</name></version>
+        <version><name>1.31.0</name></version>
+            </other-versions>
+          </entry>

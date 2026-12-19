@@ -1,0 +1,15 @@
+<entry>
+            <name>Mastodon</name>
+            <version>4.5.4/2026-01-14</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Mastodon/Mastodon.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Mastodon/Mastodon.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Mastodon/Mastodon.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Mastodon/Mastodon.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Mastodon/Mastodon.tgz</url>
+		  <other-versions>
+                  <version><name>4.5.4/2026-01-14</name></version>
+        <version><name>4.3.0/2024-10-17</name></version>
+        <version><name>4.2.8/2024-04-26</name></version>
+        <version><name>4.1.2/2023-06-26</name></version>
+            </other-versions>
+          </entry>

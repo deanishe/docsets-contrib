@@ -1,0 +1,14 @@
+<entry>
+            <name>click</name>
+            <version>8.4.2</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/click/click.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/click/click.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/click/click.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/click/click.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/click/click.tgz</url>
+		  <other-versions>
+                  <version><name>8.4.2</name></version>
+        <version><name>8.0.x</name></version>
+        <version><name>7.x</name></version>
+            </other-versions>
+          </entry>

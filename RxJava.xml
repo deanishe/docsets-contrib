@@ -1,0 +1,13 @@
+<entry>
+            <name>RxJava</name>
+            <version>2.2.16</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/RxJava/RxJava.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/RxJava/RxJava.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/RxJava/RxJava.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/RxJava/RxJava.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/RxJava/RxJava.tgz</url>
+		  <other-versions>
+                  <version><name>2.2.16</name></version>
+        <version><name>1.2.7</name></version>
+            </other-versions>
+          </entry>

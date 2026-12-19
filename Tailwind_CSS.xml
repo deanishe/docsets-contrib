@@ -1,0 +1,19 @@
+<entry>
+            <name>Tailwind_CSS</name>
+            <version>3.4.13-5</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Tailwind_CSS/Tailwind_CSS.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Tailwind_CSS/Tailwind_CSS.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Tailwind_CSS/Tailwind_CSS.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Tailwind_CSS/Tailwind_CSS.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Tailwind_CSS/Tailwind_CSS.tgz</url>
+		  <other-versions>
+                  <version><name>3.4.13-5</name></version>
+        <version><name>3.3.6-2</name></version>
+        <version><name>3.1.x/21_2022-06-18</name></version>
+        <version><name>3.0.x/20_2022-02-03</name></version>
+        <version><name>2.2.x/16_2021-08-12</name></version>
+        <version><name>2.1.x/15_2021-04-07</name></version>
+        <version><name>1.9.x/13_2020-10-16</name></version>
+        <version><name>0.7.4</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,13 @@
+<entry>
+            <name>IBM_Maximo_Javadocs</name>
+            <version>7.6.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/IBM_Maximo_Javadocs/IBM_Maximo_Javadocs.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/IBM_Maximo_Javadocs/IBM_Maximo_Javadocs.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/IBM_Maximo_Javadocs/IBM_Maximo_Javadocs.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/IBM_Maximo_Javadocs/IBM_Maximo_Javadocs.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/IBM_Maximo_Javadocs/IBM_Maximo_Javadocs.tgz</url>
+		  <other-versions>
+                  <version><name>undefined</name></version>
+        <version><name>7.6.0</name></version>
+            </other-versions>
+          </entry>

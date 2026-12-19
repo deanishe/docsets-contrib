@@ -1,0 +1,13 @@
+<entry>
+            <name>Love2d</name>
+            <version>11.3</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Love2d/love2d.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Love2d/love2d.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Love2d/love2d.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Love2d/love2d.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Love2d/love2d.tgz</url>
+		  <other-versions>
+                  <version><name>11.3</name></version>
+        <version><name>0.10.2</name></version>
+            </other-versions>
+          </entry>

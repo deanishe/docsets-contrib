@@ -1,0 +1,12 @@
+<entry>
+            <name>Openvswitch</name>
+            <version>2.11.90</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Openvswitch/Openvswitch.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Openvswitch/Openvswitch.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Openvswitch/Openvswitch.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Openvswitch/Openvswitch.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Openvswitch/Openvswitch.tgz</url>
+		  <other-versions>
+                  <version><name>2.11.90</name></version>
+            </other-versions>
+          </entry>

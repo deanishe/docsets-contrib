@@ -1,0 +1,12 @@
+<entry>
+            <name>Laravel_Mix</name>
+            <version>6.0.x/1_2021-01-31</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Laravel_Mix/laravel-mix.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Laravel_Mix/laravel-mix.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Laravel_Mix/laravel-mix.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Laravel_Mix/laravel-mix.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Laravel_Mix/laravel-mix.tgz</url>
+		  <other-versions>
+                  <version><name>6.0.x/1_2021-01-31</name></version>
+            </other-versions>
+          </entry>

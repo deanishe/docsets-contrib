@@ -1,0 +1,13 @@
+<entry>
+            <name>Discord4J</name>
+            <version>3.0.4</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Discord4J/Discord4J.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Discord4J/Discord4J.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Discord4J/Discord4J.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Discord4J/Discord4J.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Discord4J/Discord4J.tgz</url>
+		  <other-versions>
+                  <version><name>3.0.4</name></version>
+        <version><name>2.10.1</name></version>
+            </other-versions>
+          </entry>

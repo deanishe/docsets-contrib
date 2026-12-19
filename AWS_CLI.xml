@@ -1,0 +1,22 @@
+<entry>
+            <name>AWS_CLI</name>
+            <version>2.24.24</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/AWS_CLI/AWS-CLI.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/AWS_CLI/AWS-CLI.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/AWS_CLI/AWS-CLI.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/AWS_CLI/AWS-CLI.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/AWS_CLI/AWS-CLI.tgz</url>
+		  <other-versions>
+                  <version><name>2.24.24</name></version>
+        <version><name>2.23.12</name></version>
+        <version><name>2.22.33</name></version>
+        <version><name>2.21.3</name></version>
+        <version><name>2.19.4</name></version>
+        <version><name>2.18.15</name></version>
+        <version><name>2.17.61</name></version>
+        <version><name>2.16.9</name></version>
+        <version><name>2.15.62</name></version>
+        <version><name>2.14.6</name></version>
+        <version><name>2.13.38</name></version>
+            </other-versions>
+          </entry>

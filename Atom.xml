@@ -1,0 +1,16 @@
+<entry>
+            <name>Atom</name>
+            <version>1.57</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Atom/Atom.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Atom/Atom.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Atom/Atom.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Atom/Atom.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Atom/Atom.tgz</url>
+		  <other-versions>
+                  <version><name>1.57</name></version>
+        <version><name>1.56</name></version>
+        <version><name>1.55</name></version>
+        <version><name>1.54</name></version>
+        <version><name>1.53</name></version>
+            </other-versions>
+          </entry>

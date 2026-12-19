@@ -1,0 +1,12 @@
+<entry>
+            <name>Connect_IQ_SDK</name>
+            <version>3.1.8</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Connect_IQ_SDK/Connect_IQ_SDK.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Connect_IQ_SDK/Connect_IQ_SDK.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Connect_IQ_SDK/Connect_IQ_SDK.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Connect_IQ_SDK/Connect_IQ_SDK.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Connect_IQ_SDK/Connect_IQ_SDK.tgz</url>
+		  <other-versions>
+                  <version><name>3.1.8</name></version>
+            </other-versions>
+          </entry>

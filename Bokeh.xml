@@ -1,0 +1,12 @@
+<entry>
+            <name>Bokeh</name>
+            <version>2.2.1</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Bokeh/Bokeh.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Bokeh/Bokeh.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Bokeh/Bokeh.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Bokeh/Bokeh.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Bokeh/Bokeh.tgz</url>
+		  <other-versions>
+                  <version><name>2.0.2</name></version>
+            </other-versions>
+          </entry>

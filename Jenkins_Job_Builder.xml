@@ -1,0 +1,13 @@
+<entry>
+            <name>Jenkins_Job_Builder</name>
+            <version>2.0.0.0b3</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Jenkins_Job_Builder/Jenkins_Job_Builder.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Jenkins_Job_Builder/Jenkins_Job_Builder.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Jenkins_Job_Builder/Jenkins_Job_Builder.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Jenkins_Job_Builder/Jenkins_Job_Builder.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Jenkins_Job_Builder/Jenkins_Job_Builder.tgz</url>
+		  <other-versions>
+                  <version><name>2.0.0.0b3</name></version>
+        <version><name>1.6.2</name></version>
+            </other-versions>
+          </entry>

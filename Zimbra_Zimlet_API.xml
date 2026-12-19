@@ -1,0 +1,12 @@
+<entry>
+            <name>Zimbra_Zimlet_API</name>
+            <version>8.7</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Zimbra_Zimlet_API/zimbra-js-api.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Zimbra_Zimlet_API/zimbra-js-api.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Zimbra_Zimlet_API/zimbra-js-api.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Zimbra_Zimlet_API/zimbra-js-api.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Zimbra_Zimlet_API/zimbra-js-api.tgz</url>
+		  <other-versions>
+                  <version><name>8.7</name></version>
+            </other-versions>
+          </entry>

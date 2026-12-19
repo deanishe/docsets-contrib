@@ -1,0 +1,15 @@
+<entry>
+            <name>Consul</name>
+            <version>1.10.3</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Consul/Consul.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Consul/Consul.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Consul/Consul.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Consul/Consul.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Consul/Consul.tgz</url>
+		  <other-versions>
+                  <version><name>1.10.3</name></version>
+        <version><name>1.9.10</name></version>
+        <version><name>1.8.16</name></version>
+        <version><name>0.9.4</name></version>
+            </other-versions>
+          </entry>

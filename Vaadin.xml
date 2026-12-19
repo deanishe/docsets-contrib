@@ -1,0 +1,16 @@
+<entry>
+            <name>Vaadin</name>
+            <version>8.26.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Vaadin/Vaadin.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Vaadin/Vaadin.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Vaadin/Vaadin.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Vaadin/Vaadin.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Vaadin/Vaadin.tgz</url>
+		  <other-versions>
+                  <version><name>undefined</name></version>
+        <version><name>8.26.0</name></version>
+        <version><name>8.25.2</name></version>
+        <version><name>8.20.3</name></version>
+        <version><name>7.7.7</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,15 @@
+<entry>
+            <name>OpenUI5</name>
+            <version>1.108.32</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/OpenUI5/OpenUI5.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/OpenUI5/OpenUI5.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/OpenUI5/OpenUI5.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/OpenUI5/OpenUI5.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/OpenUI5/OpenUI5.tgz</url>
+		  <other-versions>
+                  <version><name>undefined</name></version>
+        <version><name>1.108.32</name></version>
+        <version><name>1.96.7</name></version>
+        <version><name>1.84.23</name></version>
+            </other-versions>
+          </entry>

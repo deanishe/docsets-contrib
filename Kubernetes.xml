@@ -1,0 +1,23 @@
+<entry>
+            <name>Kubernetes</name>
+            <version>1.34</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Kubernetes/Kubernetes.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Kubernetes/Kubernetes.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Kubernetes/Kubernetes.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Kubernetes/Kubernetes.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Kubernetes/Kubernetes.tgz</url>
+		  <other-versions>
+                  <version><name>1.34</name></version>
+        <version><name>1.27.1</name></version>
+        <version><name>1.26.4</name></version>
+        <version><name>1.25.9</name></version>
+        <version><name>1.24.13</name></version>
+        <version><name>1.23.17</name></version>
+        <version><name>1.22.17</name></version>
+        <version><name>1.21.14</name></version>
+        <version><name>1.20.15</name></version>
+        <version><name>1.19.16</name></version>
+        <version><name>1.18.20</name></version>
+        <version><name>1.17.17</name></version>
+            </other-versions>
+          </entry>

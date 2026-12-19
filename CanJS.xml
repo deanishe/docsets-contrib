@@ -1,0 +1,14 @@
+<entry>
+            <name>CanJS</name>
+            <version>2.1/.3_2014-10-01</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/CanJS/CanJS.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/CanJS/CanJS.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/CanJS/CanJS.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/CanJS/CanJS.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/CanJS/CanJS.tgz</url>
+		  <other-versions>
+                  <version><name>undefined</name></version>
+        <version><name>2.1</name></version>
+        <version><name>1.1</name></version>
+            </other-versions>
+          </entry>

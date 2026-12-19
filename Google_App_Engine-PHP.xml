@@ -1,0 +1,12 @@
+<entry>
+            <name>Google_App_Engine-PHP</name>
+            <version>1.445</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/Google_App_Engine-PHP/GAE-PHP.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/Google_App_Engine-PHP/GAE-PHP.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/Google_App_Engine-PHP/GAE-PHP.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/Google_App_Engine-PHP/GAE-PHP.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/Google_App_Engine-PHP/GAE-PHP.tgz</url>
+		  <other-versions>
+                  <version><name>1.445</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,13 @@
+<entry>
+            <name>TensorFlow</name>
+            <version>1.15.3</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/TensorFlow/TensorFlow.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow/TensorFlow.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow/TensorFlow.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow/TensorFlow.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/TensorFlow/TensorFlow.tgz</url>
+		  <other-versions>
+                  <version><name>1.15.3</name></version>
+        <version><name>0.12</name></version>
+            </other-versions>
+          </entry>

@@ -1,0 +1,12 @@
+<entry>
+            <name>PyMel</name>
+            <version>1.0.7</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/PyMel/PyMel.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/PyMel/PyMel.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/PyMel/PyMel.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/PyMel/PyMel.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/PyMel/PyMel.tgz</url>
+		  <other-versions>
+                  <version><name>1.0.7</name></version>
+            </other-versions>
+          </entry>

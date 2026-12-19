@@ -1,0 +1,14 @@
+<entry>
+            <name>JUCE</name>
+            <version>7.0.7</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/JUCE/JUCE.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/JUCE/JUCE.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/JUCE/JUCE.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/JUCE/JUCE.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/JUCE/JUCE.tgz</url>
+		  <other-versions>
+                  <version><name>7.0.7</name></version>
+        <version><name>6.1.6</name></version>
+        <version><name>5.4.7</name></version>
+            </other-versions>
+          </entry>

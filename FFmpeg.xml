@@ -1,0 +1,14 @@
+<entry>
+            <name>FFmpeg</name>
+            <version>4.0</version>
+              <url>https://kapeli.com/feeds/zzz/user_contributed/build/FFmpeg/FFmpeg.tgz</url>
+    <url>https://sanfrancisco.kapeli.com/feeds/zzz/user_contributed/build/FFmpeg/FFmpeg.tgz</url>
+    <url>https://newyork.kapeli.com/feeds/zzz/user_contributed/build/FFmpeg/FFmpeg.tgz</url>
+    <url>https://london.kapeli.com/feeds/zzz/user_contributed/build/FFmpeg/FFmpeg.tgz</url>
+    <url>https://frankfurt.kapeli.com/feeds/zzz/user_contributed/build/FFmpeg/FFmpeg.tgz</url>
+		  <other-versions>
+                  <version><name>4.0</name></version>
+        <version><name>3.4</name></version>
+        <version><name>2.8.8</name></version>
+            </other-versions>
+          </entry>
